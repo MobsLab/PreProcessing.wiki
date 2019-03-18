@@ -56,6 +56,32 @@ Click on a part of the image you know the size of (like the distance between two
 **Choose your tracking code**  
 Click on choose tracking and open the scroll down menu. A range of codes are available for different tasks and setups. They are all based ont the same basic structure. If you want to add a new tracking code for a new experiment you designed you should copy as closely as possible the structure of these codes. Here we will illustrate with the code 'TrackingSleepSession'. Click on the code of your choice and then press 'track'.  
 ![image](https://user-images.githubusercontent.com/41677251/54527574-9c61be80-497a-11e9-901b-6fcff68db338.png)  
+  
+**Launch your tracking**  
+Choose your session name, give the number of your mouse and the duration of the session. Recording will stop automatically after this time.    
+![image](https://user-images.githubusercontent.com/41677251/54531075-bbfde480-4984-11e9-85b8-5f87dd89e009.png)  
+  
+When you click on StartExpe the windows will open but recording does not start yet. Here is a description of the parameters to help you track your mouse.  
+![image](https://user-images.githubusercontent.com/41677251/54532413-f74de280-4987-11e9-8470-bde85651ddf2.png)  
+
+**ImDiff window : immobility measurement**
+These sliders control variables related to the bottom window of the tracking interface. This shows how much your mouse has been moving over recent time. The blue line gives the value of Imdiff (ImageDifference) which is the number of pixels that has changed between two successive images: if the mouse is immobile (freezing, sleeping) this value is very low. Note that this value is not calculatedAt the end of the sessions a period called FreezeEpoch will be calculated from this measurement using the threshold you have set (red line): all values below the red line will be classified as immobility in this epoch.
+--> freezing threshold: the threshold used to define immobility. It corresponds to the red line on the ongoing Imdiff value.  
+--> Yaxis: change the y axis on the Imdiff window  
+
+**Tracking parameters**  
+These sliders control various parameters related to tracking.  
+--> threshold: the black and white image is thresholded (mouse is dark on light background) according to this value. Everything dark enough is a potential location of the mouse.  
+--> min size:  only parts of the image obtained after thresholding which are larger than this size will be considered as a potential location for the mouse.  In the example below, you can see the importance of getting this parameter right.  
+![image](https://user-images.githubusercontent.com/41677251/54533121-c1116280-4989-11e9-8653-a57f926dee99.png)  
+
+--> erode obj size: this allows you to erode and dilate the objects detected after thresholding. This typically allows to merge two objects that are often separated by a small distance. For example the tail of the mouse is sometimes seen as detached from the body because of changes in shadows. With this parameter you can dilate the two objects and make them join so that they are tracked as a single object. See the example below.  
+![image](https://user-images.githubusercontent.com/41677251/54533103-b3f47380-4989-11e9-9241-79f510d0e4f0.png)
+  
+--> Fz Srnd Sz: the parameter is the size of the box around the mouse's current position that is used to calculate the number of pixels changing. It should be adjusted so that the dark grey box contains the whole mouse.  
+--> smoothing: this parameters smooths the original image taken from the camer. It should in general be set to 0, except when filming on a grid (for example in fear conditioning boxes).
+
+
 
 
 

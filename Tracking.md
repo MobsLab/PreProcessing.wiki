@@ -81,7 +81,8 @@ These sliders control various parameters related to tracking.
 --> Fz Srnd Sz: the parameter is the size of the box around the mouse's current position that is used to calculate the number of pixels changing. It should be adjusted so that the dark grey box contains the whole mouse.  
 --> smoothing: this parameters smooths the original image taken from the camer. It should in general be set to 0, except when filming on a grid (for example in fear conditioning boxes).
 
-
+## Session end  
+The session will cease automatically after the pre-assigned time limit. If you want to stop earlier press 'stop emergency'. At the end of the session an overview figure of the session will be saved along with behavResources.mat and the video and/or individual tracking frames. The content of behavResources.mat is detailed in another article.
 
 
 

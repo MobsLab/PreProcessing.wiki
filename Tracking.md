@@ -30,7 +30,7 @@ Gen_Track_ObjectOrientated_ForTwoCams
   
 --> Choose the stimulator type  
 
-**Get the ref**   
+**Get the reference**   
 ![image](https://user-images.githubusercontent.com/41677251/54526835-4db32500-4978-11e9-98b3-7266b56e0b4d.png)  
 The reference picture should be your environment with no mouse (IR camera can have mouse in picture).  
 Make sure the ref is with exactly the same lighting as you will do your experiment.  
@@ -38,12 +38,24 @@ Make sure the whole environment is visible.
 After taking the picture, press save and then close.  
   
 **Get the mask**   
+![image](https://user-images.githubusercontent.com/41677251/54526974-c4e8b900-4978-11e9-92c2-b3f0f773e9b0.png)  
+Select the subregion of the image which contains your environment. The mask (turquoise region on the GUI) will be excluded from the tracking - if the mouse goes here it will not be found and if there is a change of light / object moved in these region it will be ignored.  
+When you're done press save and close. 
+Reset mask allows you to start over.  
+Circle button allows to toggle between drawing a circle and drawing a shape with lines.  
+Mask out draws the external lines of the environment. Draw the lines and then double click to validate.    
+Mask in draws the internal lines - this can be used to exclude a subpart of the environment like in this example.  
+ 
+![image](https://user-images.githubusercontent.com/41677251/54527102-2ad54080-4979-11e9-807b-9251efb5ad1d.png)  
+  
+**Calibrate the pixel to cm conversion**   
+![image](https://user-images.githubusercontent.com/41677251/54527299-c36bc080-4979-11e9-8f39-ba85a8fe1ab5.png)  
+Click on a part of the image you know the size of (like the distance between two walls) then enter the distance in cm.  
+![image](https://user-images.githubusercontent.com/41677251/54527530-8227e080-497a-11e9-9a1e-e1504c730ed2.png)  
+
+**Choose your tracking code**  
+Click on choose tracking and open the scroll down menu. A range of codes are available for different tasks and setups. They are all based ont the same basic structure. If you want to add a new tracking code for a new experiment you designed you should copy as closely as possible the structure of these codes. Here we will illustrate with the code 'TrackingSleepSession'. Click on the code of your choice and then press 'track'.  
+![image](https://user-images.githubusercontent.com/41677251/54527574-9c61be80-497a-11e9-901b-6fcff68db338.png)  
 
 
 
-
-
-
-
-
-**Step by step of tracking code**

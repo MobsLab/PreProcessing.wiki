@@ -9,5 +9,12 @@ This wiki is divided in n parts:
 * **Sleep processing:** The second part explains how to process sleep data in Matlab.
 It will describe how to compute sleep stages in several ways, and find the substages N1, N2 and N3. it will also show how to detect sleep events such as delta waves, down states, ripples and spindles.
 
+# Index
+### [Home](https://github.com/MobsLab/Processing/wiki/Home)
+## Preprocessing
+### [behavRessources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
+### [Tracking](https://github.com/MobsLab/Processing/wiki/Tracking)
+## Sleep processing
+### [Sleep scoring]
 
 

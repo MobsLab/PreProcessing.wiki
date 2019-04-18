@@ -1,1 +1,0 @@
-There are 3 method for sleep scoring

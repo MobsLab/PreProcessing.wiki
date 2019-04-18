@@ -1,0 +1,1 @@
+There are 3 method for sleep scoring, which consist in spliting a sleep session in wake, REM and NREM.

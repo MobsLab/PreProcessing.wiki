@@ -1,0 +1,1 @@
+Split the NREM epochs in 3 substages: N1, N2 and N3 (human-like classification).

@@ -15,6 +15,7 @@ It will describe how to compute sleep stages in several ways, and find the subst
 ### [behavRessources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
 ### [Tracking](https://github.com/MobsLab/Processing/wiki/Tracking)
 ## Sleep processing
-### [Sleep scoring]
-
+### [Sleep scoring](https://github.com/MobsLab/Processing/wiki/Sleep-scoring)
+### [Sleep events](https://github.com/MobsLab/Processing/wiki/Sleep-events)
+### [Sleep substages](https://github.com/MobsLab/Processing/wiki/Sleep-substages)
 

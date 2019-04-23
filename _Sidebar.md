@@ -1,7 +1,7 @@
 # Index
 ### [Home](https://github.com/MobsLab/Processing/wiki/Home)
 ## Preprocessing
-### [behavRessources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
+### [behavResources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
 ### [Tracking](https://github.com/MobsLab/Processing/wiki/Tracking)
 ### [Preprocessing of Intan files] (https://github.com/MobsLab/Processing/wiki/Preprocessing-of-Intan-files)
 ## Sleep processing

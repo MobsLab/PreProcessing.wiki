@@ -5,7 +5,7 @@ Preprocessing of electrophysiology data refers to two main operations that are p
 Before you start the preprocessing, check that you have two folders:
     1. One comes from the Intan software and contains electrophysiology data with the files names such as
 
-**amplifier.dat **- this is the file with brain signals - the heaviest and the most important of all; (if the merging and ref substraction is already done, the name of this file has to be amplifier_MXXX.dat (XXX=mouse number)) 
+**amplifier.dat **- this is the file with brain signals - the heaviest and the most important of all; (if the merging and ref substraction is already done, the name of this file has to be amplifier_MXXX.dat (XXX=mouse number))
 **auxiliary.dat** - this file contain 3-axis accelerometer data. Accelerometer is present only on 32 channel headstages, so you will not have this file if you record with 16 channel headstage;
 **digitalin.dat** - this file contains information about your digital inputs. If you have not selected any digital inputs to be recorded, this file would not exist;
 **supply.dat** - this file contains information about power supply to the recording board. Always exists.

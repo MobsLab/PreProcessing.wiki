@@ -116,3 +116,35 @@ Let’s go through possible options in the first column that describe structures
 * **LaserInput** - channel of stimulation laser - optogenetics. This option will paint the row pink.
 * **Digin** - digital input channel. This option will paint the row pink.
 * **AnalogInput** - This option will paint the row pink.
+
+In the second column, you have to define whether the wire in question is in the left or hemisphere. The third option is NaN.  
+You can also press ‘Apply Same Info to Multiple Channels’ and define several channels with the same information.
+
+
+After you have defined the identities of each electrophysiological channel, you will be asked to provide the identities digital inputs you have recorded. After pressing ‘**Digital Channel Identity**’ button, the window will open with drop-down menus (their number will be equal to the number you have indicated in **NumDigitalInputs** field). 
+
+![pasted image 0 (3) (1)](https://user-images.githubusercontent.com/41677251/56571462-4ad1d280-65bd-11e9-8fb0-22aacf3c6e51.png) 
+_Figure 4._ Window to enter identities of digital channels. Called by **Digital Channel Identity**.
+
+Please select the identity if each digital input from the following list:
+* **ONOFF** - input that records switching on and off the recording of the data during the experiment;
+* **STIM** - input that records stimulation events;
+* **CS+WN** - conditioned stimulus being white noise sound paired with an unconditioned stimulus;
+* **CS+Tone** - conditioned stimulus being pure tone sound paired with an unconditioned stimulus;
+* **CS-WN** - conditioned stimulus being white noise sound unpaired with an unconditioned stimulus;
+* **CS-Tone** - conditioned stimulus being pure tone sound unpaired with an unconditioned stimulus;
+* **DeltaTone** - input that records sound tones delivered in response to the detection of the delta wave;
+* **CAMERASYNC** - input that records pulses that are meant to serve as a means of video-electrophy synchronization ;
+* **Laser** - input that records laser activity (optogenetics experiment);
+* **Shock** - input that records electrical shock events;
+* **NaN** - nothing on this input;
+* **OdorON** - input that records the onset of odor delivery;
+* **OdorOFF** - input that records the offset of odor delivery. 
+
+After you have recorded the identities, you can indicate the channels that will be used in the analysis later. The idea of this procedure is to select only the best channels which you are sure contain meaningful information for your analysis. For example, if your ECG wire is very noisy and often it’s not possible to see QRS-complexes, you would not want to include it in the analysis. Likewise, if you don’t see ripples on the channel that you thought you have inserted in the pyramidal layer of the hippocampus, there is no reason to mark it as a hippocampal channel with ripples (dHPC_rip).
+
+To call this pop-up window, press ‘**ChannelsToAnalyze**’ button. You will see the following interface:
+
+![pasted image 0 (4) (1)](https://user-images.githubusercontent.com/41677251/56571732-da778100-65bd-11e9-8031-f74a299ea071.png)
+_Figure 5._ Window to enter channels that are good for analysis. Called by **ChannelsToAnalyze**
+

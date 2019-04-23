@@ -14,8 +14,7 @@ Before you start the preprocessing, check that you have two folders:
 The name of this folder has to end by the date and time of the session : ‘_yymmdd_hhmmss’
 2. Another folder comes from the Matlab and the tracking code that you used to control your experiment. It contains video recorded from the camera and **behavResources.mat** with the results of tracking.
 
-If you have both folders and all necessary files, you can start preprocessing. All codes are stored in _Dropbox/PrgMatlab/Processing/_. With these codes you can either preprocess one session of data or concatenate several separate recording sessions.
-
+If you have both folders and all necessary files, you can start preprocessing. All codes are stored in _Dropbox/PrgMatlab/Processing/_. With these codes you can either preprocess one session of data or concatenate several separate recording sessions.  
 ***!!! Please have a back-up of the raw data you will preprocess. Raw data will be modified in the preprocessing !!!***
 
 # Enter general information about the experiment
@@ -24,3 +23,39 @@ Start preprocessing in the new folder and make it current directory in Matlab. F
 
 Type **GUI_StepOne_ExperimentInfo** in the command line.
 
+![pasted image 0](https://user-images.githubusercontent.com/41677251/56567972-4f46bd00-65b6-11e9-8c1d-99abd349d258.png)
+_Figure 1._ Window to enter information about your experiment to be preprocessed. Called by **GUI_StepOne_ExperimentInfo**
+
+Availability of fields will change with completion of the previous ones. 
+
+* **MouseNum** - number of the mouse recorded (what is written on its cage);
+* **Mouse strain** - select mouse strain;
+* **Experimenter** - select who recorded the mouse (initials indicated: f.e., SB=Sophie Bagur);
+* **Date** - format: YYYY MM DD;
+* **SessionName** - name of the experiment, it will be placed in the name of the file; Tick SleepSession, if the resulting file contains only sleep.
+* **RecordingRoom** - select a room where you’ve recorded the experiment from the list;
+* **RecordingEnvironment** - select a recording environment where you’ve recorded the experiment from the list (f.e., UMaze, or HomeCage);
+* **CameraType** - select an option: either infrared FLIR camera or LogiTech WebCam;
+
+Those are the the principal fields, without filling them out you will not be able to proceed in preprocessing. There are optional fields that you may fill out if they are relevant. Otherwise, press ‘**I’m done**’ button and ‘**Next Step**’ button.  
+Optional fields include:
+__________________________________________________
+* **Optogenetics** - if you have injected the virus to do optogenetics experiment, please fill out the tab bellow:
+* _Virus injected_ - select from the list below;
+* _Injection location_ - select from the list below;
+* _Fiber location_ - select from the list below;
+* _Stimulation intensity_ - enter in the field the value you’ve measured with light-meter;  
+Tick **OptoSession** if you perform stimulation in this session.
+__________________________________________________
+* **Drug Injection** - if your experiment include drug injection, please fill out the tab bellow (you have possibility to enter info about two drugs - if you have only one leave the other one untouched): 
+* _Drug injected_ - select from the list below;
+* _Dose_ - enter in the field in mg/kg;
+* _Injection day_ - enter in the format YYYY MM DD;
+* _Injection time_ - enter in the format HH MM;
+__________________________________________________
+* **Electrical Stimulation** - if your animal is implanted with electrical stimulation electrode, please fill out the tab below (you have possibility to enter info about two stimulation sites - if you have only one leave the other one untouched): 
+* _Location_ - select location of stimulation electrode from the list below;
+* _Intensity_ - enter in the field in V;  
+Tick **StimSession**, if you stimulate during this session;  
+__________________________________________________
+* **Any general comments?** - here you can describe features and properties of this experiment that have not been described before. Notes, warnings and so forth. This field will be recorded in ‘_Notes_’ field of ‘_General Information_’ tab of XML file.

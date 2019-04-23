@@ -123,7 +123,7 @@ You can also press ‘Apply Same Info to Multiple Channels’ and define several
 
 After you have defined the identities of each electrophysiological channel, you will be asked to provide the identities digital inputs you have recorded. After pressing ‘**Digital Channel Identity**’ button, the window will open with drop-down menus (their number will be equal to the number you have indicated in **NumDigitalInputs** field). 
 
-![pasted image 0 (3) (1)](https://user-images.githubusercontent.com/41677251/56571462-4ad1d280-65bd-11e9-8fb0-22aacf3c6e51.png) 
+![pasted image 0 (3) (1)](https://user-images.githubusercontent.com/41677251/56571462-4ad1d280-65bd-11e9-8fb0-22aacf3c6e51.png)   
 _Figure 4._ Window to enter identities of digital channels. Called by **Digital Channel Identity**.
 
 Please select the identity if each digital input from the following list:
@@ -145,6 +145,81 @@ After you have recorded the identities, you can indicate the channels that will 
 
 To call this pop-up window, press ‘**ChannelsToAnalyze**’ button. You will see the following interface:
 
-![pasted image 0 (4) (1)](https://user-images.githubusercontent.com/41677251/56571732-da778100-65bd-11e9-8031-f74a299ea071.png)
+![pasted image 0 (4) (1)](https://user-images.githubusercontent.com/41677251/56571732-da778100-65bd-11e9-8031-f74a299ea071.png)   
 _Figure 5._ Window to enter channels that are good for analysis. Called by **ChannelsToAnalyze**
 
+First, you should indicate the reference channel that will be used to re-reference your data. Indicate the number of your recorded reference channel in the **Ref** field. If you will not indicate the reference channel, that would mean you do not want re-referencing. You will have to indicate it later.  
+Indicate the number of any channel that is good for analysis in the following windows. If you do not have a channel for the particular structure leave NaN value in the field. If you have several good channels for one structure, select the best one:
+* **Ref** - reference;
+* **Bulb_sup** - superficial olfactory bulb channel;
+* **Bilb_deep** - deep olfactory bulb channel;  
+_Difference between superficial and deep olfactory bulb channels is defined by the inversion of respiration-related oscillations: the dipole is supposed to be situated at around the surface of olfactory bulb. If you have good inversion, mark one of the electrodes deep, and one electrode superficial. Deep electrode should have pronounced gamma oscillations during wakefulness._
+![unnamed (1)](https://user-images.githubusercontent.com/41677251/56572073-90db6600-65be-11e9-934b-a67f550ac7b2.png)   
+_Figure 6._ Example of olfactory bulb channels. Note the inversion of LFP - one of the channels is superficial, the other one is deep.  
+
+* **dHPC_sup** - superficial dorsal hippocampus channel;
+* **dHPC_deep** - deep dorsal hippocampus channel;
+* **dHPC_rip** - dorsal hippocampus channel with ripples (pyramidal layer);
+
+_Difference between **superficial**, **middle** and **deep** hippocampal channels could be attributed to their relations to the occurence of sharp-wave ripples complexes. **Middle** hippocampal channel (aka pyramidal layer) is characterized by flat appearance and pronounced ripples without much of a sharp wave. This is the layer where the neurons are most densely packed - the probability to find neurons there is the highest. **Superficial** hippocampal channel is above the middle one and is characterized by the sharp wave deflection up with minimum amount of ripples. **Deep** hippocampal channel is detectable of the presence of negative sharp wave ripple deflection._
+
+* **PaCx_sup** - superficial parietal cortex channel;
+* **PaCx_deep** - deep parietal cortex channel;
+* **PFCx_sup** - superficial prefrontal cortex channel;
+* **PFCx_deltasup** - superficial prefrontal cortex channel that would be perfect for differential detection of delta waves (different from _deltadeep only during delta waves);
+* **PFCx_deep** - deep prefrontal cortex channel;
+* **PFCx_deltadeep** - deep prefrontal cortex channel that would be perfect for differential detection of delta waves (different from _deltasup only during delta waves);  
+_Cortical channels could be subdivided in **superficial**, **deep** and **middle** ones. They could be differentiated by the deflection of delta wave. In **superficial** channels delta wave  deflection is negative, in **middle** ones it is flat, and in **deep** cortical channels the deltas are upwards._   
+_For the differential detection of delta waves, it is more convenient to use channels that are very similar in activity except during the times of delta waves. In that case, we would call cortical delta deep channel (**PFCx_deltadeep**) the channel with positive delta deflection, and cortical delta superficial channel (**PFCx_deltasup**) the channel that repeats the **PFCx_deltadeep** everywhere except the delta wave: the delta on it could be either flat or negative._
+
+* **PFCx_spindle** - prefrontal cortex channel with spindles;
+
+* **MoCx_sup** - superficial motor cortex channel;
+* **MoCx_deep** - deep motor cortex channel;
+* **AuCx** - auditory cortex channel;
+* **AuTh** - auditory thalamus channel;
+* **NRT** - nucleus reticularis of thalamus channel;
+* **Amyg** - amygdala channel;
+* **PiCx** - piriform cortex;
+* **InsCx** - insular cortex channel;
+* **TaeniaTecta** - taenia tecta channel;
+* **EMG** - electromyography channel;
+* **EKG** - electrocardiography channel;
+* **VLPO** - VLPO nucleus of hypothalamus channel;
+* **Respi** - respiration channel (recorded with plethysmography or thermocouple - not from within olfactory bulb!).
+
+Press ‘**Ok**’ when you have done with assigning channels to analyze, press ‘**Get spike channel info**’ to give the information about your spike processing pipeline. Note that this button will not be available if you have not ticked ‘**Are there spikes to process?**’ checkbox.
+
+Upon pressing, you will be asked to give the number of spike groups which would be equal to your number of good spike groups (tetrodes, in case you record neurons with tetrodes). You will get a window with the number of rows that is equal to number of spike groups. Fill up the second column with number of channels in each spike group. The third column is reference channels that you will subtract from each channel of your spike group. (You may want to subtract averaged non-spiky tetrode to make automatic spike sorting more powerful.) If you indicate more than one channels for re-referencing, the average of indicated channel will be subtracted from each channel in the spike group. For spike group re-referencing, you have three options:
+* Subtract nothing from any given spike group: leave the corresponding third column blank
+* Subtract the same averaged reference from each spike group: to do that either fill up the third columns with the same numbers, or press ‘**Apply Ref channels**’ where you can make batch fill-up.
+* Subtract individual group of reference channels from each spike group: indicate reference group separately for each spike group.  
+Re-referencing procedure will create a branch of files to which suffix ‘__SpikeRef_’ would be added. You can also define the period of threshold calculation for the spike extraction step. It is 0-60 sec by default.
+
+![unnamed (2) (1)](https://user-images.githubusercontent.com/41677251/56573058-920d9280-65c0-11e9-9dff-8b86c14ff732.png)   
+_Figure 10._ Window to enter spike groups. Called by **Get spike channel info**
+
+When you have done with describing channels identity, press ‘**I’m done**’ button. This will take you to the last step of preprocessing interface:
+
+_Figure 11._ Window to define files to process. Called by **GUI_StepThree_FolderInfo**
+
+In the upper left corner you will see the resume about your data. If everything is ok there, please click on the ‘**GetTheDataFolders**’ button and indicate how many folders you want to process/concatenate. Type 1 if you have only one session of data to pre-process and type the actual number if you have more. 
+
+_Figure 12._ Window to enter folders with files. Called by **GetTheDataFolders**
+
+In the new pop-up window you will see a table with ‘**GetFile**’ button in the left column. If you press this button, you will be asked to select a folder that contains files recorded with Intan (<amplifier.dat>, <digitalin.dat>, etc.) first, and then a folder that contains results of tracking (<behavResources.mat>). The folders should be provided always in such order! After you have selected the folders their full paths will appear in the second and third columns of the window.  
+The fourth column is reserved for the name of this specific session. Interval set with this name, that delineates the session in time, will be created in the _behavResources.mat_ if you concatenate several sessions together. The interval sets will be stored in the structure _SessionEpoch_.  
+In the fifth column, you can indicate that you do not want re-referencing by checking ‘**RefDone**’ check box. This could be when you do not have any good reference recorded, or you have already done the re-referencing, or for other reason. If you check ‘**MergeDone**’ box, the procedure of merging _amplifier.dat_, _auxiliary.dat_ and _digitalin.dat_ in one file will not be executed. This could be when you have already done it, or for other reason.  
+Fill out these fields for all sessions you want to concatenate or pre-process and press ‘**I’m done**’ button.  
+Then press on the drop-down menu that contains the list of folders for preprocessing, and check that everything is correct.
+
+After pressing ‘**I’m done**’ button the pre-processing will start.
+
+_Figure 13._ Final look of final window
+
+If you have only one recording session to pre-process, behavResources.mat will be copied to the folder you do preprocessing in. If you concatenate several recorded sessions, the code will create the following variables in concatenated _behavResources_:
+* **behavResources** - a structure that lists all concatenated behavResources.mat files that you concatenate in the order you gave to the code. So, for example, _behavResources(3).mask_ would be a mask from the 3rd session.
+* **SessionEpoch** - a structure that contains interval sets that correspond to the start and the end of each concatenated recorded session in concatenated file. They will have the names that you entered in the fourth column of the folders window (see p. 11);
+* **ZoneNames** - all names of any zones that were found in all concatenated sessions.
+ 
+All the other variables are the same as in normal _behavResources_ but the time and data are concatenated together. 

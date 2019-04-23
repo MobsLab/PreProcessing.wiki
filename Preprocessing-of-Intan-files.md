@@ -62,6 +62,8 @@ __________________________________________________
 
 Press ‘**I’m done**’ button - this will record your answers to _ExpeInfo.mat_. Press ‘**Next Step**’ button, and it will open GUI to enter information about electrophysiology files. 
 
+# Enter general information about the recorded channels
+
 You also can call it with **GUI_StepTwo_RecordingInfo**.
 
 ![pasted image 0 (1)](https://user-images.githubusercontent.com/41677251/56569290-f62c5880-65b8-11e9-8c1c-31b4dc5f5e54.png)
@@ -198,6 +200,8 @@ Re-referencing procedure will create a branch of files to which suffix ‘__Spik
 
 ![unnamed (2) (1)](https://user-images.githubusercontent.com/41677251/56573058-920d9280-65c0-11e9-9dff-8b86c14ff732.png)   
 _Figure 10._ Window to enter spike groups. Called by **Get spike channel info**
+
+# Enter information about the location of files to process
 
 When you have done with describing channels identity, press ‘**I’m done**’ button. This will take you to the last step of preprocessing interface:
 

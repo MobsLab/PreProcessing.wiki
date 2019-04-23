@@ -59,3 +59,10 @@ __________________________________________________
 Tick **StimSession**, if you stimulate during this session;  
 __________________________________________________
 * **Any general comments?** - here you can describe features and properties of this experiment that have not been described before. Notes, warnings and so forth. This field will be recorded in ‘_Notes_’ field of ‘_General Information_’ tab of XML file.
+
+Press ‘**I’m done**’ button - this will record your answers to _ExpeInfo.mat_. Press ‘**Next Step**’ button, and it will open GUI to enter information about electrophysiology files. 
+
+You also can call it with **GUI_StepTwo_RecordingInfo**.
+
+![pasted image 0 (1)](https://user-images.githubusercontent.com/41677251/56569290-f62c5880-65b8-11e9-8c1c-31b4dc5f5e54.png)
+_Figure 2._ Window to enter general information about the identity of the channels recorded. Called by **GUI_StepTwo_RecordingInfo**

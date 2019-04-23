@@ -217,7 +217,7 @@ After pressing ‘**I’m done**’ button the pre-processing will start.
 
 _Figure 13._ Final look of final window
 
-If you have only one recording session to pre-process, behavResources.mat will be copied to the folder you do preprocessing in. If you concatenate several recorded sessions, the code will create the following variables in concatenated _behavResources_:
+If you have only one recording session to pre-process, _behavResources.mat_ will be copied to the folder you do preprocessing in. If you concatenate several recorded sessions, the code will create the following variables in concatenated _behavResources_:
 * **behavResources** - a structure that lists all concatenated behavResources.mat files that you concatenate in the order you gave to the code. So, for example, _behavResources(3).mask_ would be a mask from the 3rd session.
 * **SessionEpoch** - a structure that contains interval sets that correspond to the start and the end of each concatenated recorded session in concatenated file. They will have the names that you entered in the fourth column of the folders window (see p. 11);
 * **ZoneNames** - all names of any zones that were found in all concatenated sessions.

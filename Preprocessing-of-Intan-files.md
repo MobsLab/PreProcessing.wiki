@@ -66,3 +66,53 @@ You also can call it with **GUI_StepTwo_RecordingInfo**.
 
 ![pasted image 0 (1)](https://user-images.githubusercontent.com/41677251/56569290-f62c5880-65b8-11e9-8c1c-31b4dc5f5e54.png)
 _Figure 2._ Window to enter general information about the identity of the channels recorded. Called by **GUI_StepTwo_RecordingInfo**
+
+* **NumWidebandChannels** - enter how many channels you have recorded. Usually, you record 16 or 32 channels, but the number could be any (if you supressed recording of some channels, f.e.);
+* Tick **Are there spikes to process** if you have spikes to process. This box checked will allow you to describe spike groups later, which will not happen if this box is not checked;
+* **NumAcceleroChannels** - choose how many accelerometer channels you have. 0 if you recorded with 16-channel headstage, or chose not to record accelerometer on other headstages. 3 if you recorded with 32-channel headstage, 6 if you recorded with 2 32-channel headstages, etc.
+* **NumDigChannels** - enter number of digital channels - it is 0 (if you did not record them) or 1 (if you did). Real number of channels is encoded in **NumDigitalInputs** - enter there how many inputs you have opened in the Intan Software to record. If you press on ‘**? Digin ?**’ yellow button, you will see help. To close it, press on the button again.
+* **NumAnalogChannels** - enter number of analog channels you recorded.
+
+Press ‘**I’m done**’ button - this will record your answers to _ExpeInfo.mat_.
+
+To assign real-world identity to each of your channels, press **Channel Identity**. 
+
+![pasted image 0 (2)](https://user-images.githubusercontent.com/41677251/56569838-0c86e400-65ba-11e9-90f4-4fe8f77484af.png)
+_Figure 3._ Window to enter identities of electrophysiological channels. Called by **Channel Identity**. Note small window in the upper right corner. It is called by pressing on **Apply Same Info to Multiple Channels**. See text for description
+
+You will see the window with three rows of drop-down menus - each row corresponds to one channel you have. In the first column, you indicate which structure this channel corresponds to (for full list, see below). In the second column, you indicate whether the wire is in the right ot left hemisphere (or NaN - not applicable). In the third column, you indicate position of the electrode on the dorsal-ventral axis:
+* **EEG (-1)** when you record from above the dura mater;
+* **ECOG (0)** when you record from the surface of the skull;
+* **Sup (1)** when you record from the superficial layer;
+* **Mid (2)** when you record from the middle layer;
+* **Deep (3)** when you record from the deep layer’
+* **NaN** - not applicable.
+
+Let’s go through possible options in the first column that describe structures:
+* **Nthg** - when the hole on the EIB is empty, or the channel is lost. This option will paint the row black;
+* **dHPC** - dorsal hippocampus. This option will paint the row light blue.
+* **vHPC** - ventral hippocampus. This option will paint the row light blue.
+* **CA2** - This option will paint the row light blue.
+* **CA3** - This option will paint the row light blue.
+* **DenG** - dentate gyrus. This option will paint the row light blue.
+* **PFCx** - prefrontal cortex. This option will paint the row red.
+* **PaCx** - parietal cortex. This option will paint the row orange.
+* **MoCx** - motor cortex. This option will paint the row orange.
+* **AuCx** - auditory cortex. This option will paint the row orange.
+* **Bulb** - olfactory bulb. This option will paint the row dark blue.
+* **PiCx** -  piriform cortex. This option will paint the row blue.
+* **VLPO** of hypothalamus. This option will paint the row purple.
+* **NRT** - nucleus reticularis of thalamus. This option will paint the row violet.
+* **AuTh** - auditory thalamus. This option will paint the row orange.
+* **TT** - tenium tecta. This option will paint the row blue.
+* **Amyg** - amygdala. This option will paint the row green.
+* **EKG** - electrocardiogram. This option will paint the row yellow.
+* **EMG** - electromyogram. This option will paint the row yellow.
+* **EOG** - electrooculogram. This option will paint the row yellow.
+* **Ref** - reference. This option will paint the row transparent. 
+* **Accelero** - accelerometer. This option will paint the row gray.
+* **Stimulator** - stimulator channel from online place decoding software. This option will paint the row pink.
+* **Respi** - respiration recorded in plethysmograph (or with thermocouple). This option will paint the row pink.
+* **LaserInput** - channel of stimulation laser - optogenetics. This option will paint the row pink.
+* **Digin** - digital input channel. This option will paint the row pink.
+* **AnalogInput** - This option will paint the row pink.

@@ -155,8 +155,9 @@ Indicate the number of any channel that is good for analysis in the following wi
 * **Ref** - reference;
 * **Bulb_sup** - superficial olfactory bulb channel;
 * **Bilb_deep** - deep olfactory bulb channel;  
-_Difference between superficial and deep olfactory bulb channels is defined by the inversion of respiration-related oscillations: the dipole is supposed to be situated at around the surface of olfactory bulb. If you have good inversion, mark one of the electrodes deep, and one electrode superficial. Deep electrode should have pronounced gamma oscillations during wakefulness._
-![unnamed (1)](https://user-images.githubusercontent.com/41677251/56572073-90db6600-65be-11e9-934b-a67f550ac7b2.png)   
+_Difference between superficial and deep olfactory bulb channels is defined by the inversion of respiration-related oscillations: the dipole is supposed to be situated at around the surface of olfactory bulb. If you have good inversion, mark one of the electrodes deep, and one electrode superficial. Deep electrode should have pronounced gamma oscillations during wakefulness._ 
+
+![04OBchan](https://user-images.githubusercontent.com/41677251/56892290-79e5b980-6a7f-11e9-9bbe-3a46cd46726c.png) 
 _Figure 6._ Example of olfactory bulb channels. Note the inversion of LFP - one of the channels is superficial, the other one is deep.  
 
 * **dHPC_sup** - superficial dorsal hippocampus channel;
@@ -164,6 +165,9 @@ _Figure 6._ Example of olfactory bulb channels. Note the inversion of LFP - one 
 * **dHPC_rip** - dorsal hippocampus channel with ripples (pyramidal layer);
 
 _Difference between **superficial**, **middle** and **deep** hippocampal channels could be attributed to their relations to the occurence of sharp-wave ripples complexes. **Middle** hippocampal channel (aka pyramidal layer) is characterized by flat appearance and pronounced ripples without much of a sharp wave. This is the layer where the neurons are most densely packed - the probability to find neurons there is the highest. **Superficial** hippocampal channel is above the middle one and is characterized by the sharp wave deflection up with minimum amount of ripples. **Deep** hippocampal channel is detectable of the presence of negative sharp wave ripple deflection._
+
+![01HipChan](https://user-images.githubusercontent.com/41677251/56893010-a00c5900-6a81-11e9-8332-1a6dc983ecee.png)
+_Figure 7._ Example of hippocampal channels. Note the prominent ripples on **dHPC_rip** channel. **dHPC_sup** is defined by the presence of positive sharp waves that accompany ripples. Sharp waves in **dHPC_deep** are downwards.
 
 * **PaCx_sup** - superficial parietal cortex channel;
 * **PaCx_deep** - deep parietal cortex channel;
@@ -174,7 +178,13 @@ _Difference between **superficial**, **middle** and **deep** hippocampal channel
 _Cortical channels could be subdivided in **superficial**, **deep** and **middle** ones. They could be differentiated by the deflection of delta wave. In **superficial** channels delta wave  deflection is negative, in **middle** ones it is flat, and in **deep** cortical channels the deltas are upwards._   
 _For the differential detection of delta waves, it is more convenient to use channels that are very similar in activity except during the times of delta waves. In that case, we would call cortical delta deep channel (**PFCx_deltadeep**) the channel with positive delta deflection, and cortical delta superficial channel (**PFCx_deltasup**) the channel that repeats the **PFCx_deltadeep** everywhere except the delta wave: the delta on it could be either flat or negative._
 
+![06PFC](https://user-images.githubusercontent.com/41677251/56892537-3dff2400-6a80-11e9-85dc-581e86f2bd26.png)
+_Figure 8._ Example of prefrontal cortex channels. Arrows point at the delta wave event. Note that in deep layers the delta wave appears positive, but the more superficial you go, the more negative it becomes. In the middle layers, delta waves are flat.
+
 * **PFCx_spindle** - prefrontal cortex channel with spindles;
+
+![05Spindles](https://user-images.githubusercontent.com/41677251/56893297-79025700-6a82-11e9-8b32-e6d6ca145323.png)
+_Figure 8._ Example of prefrontal cortex spindle channel.
 
 * **MoCx_sup** - superficial motor cortex channel;
 * **MoCx_deep** - deep motor cortex channel;
@@ -198,18 +208,20 @@ Upon pressing, you will be asked to give the number of spike groups which would 
 * Subtract individual group of reference channels from each spike group: indicate reference group separately for each spike group.  
 Re-referencing procedure will create a branch of files to which suffix ‘__SpikeRef_’ would be added. You can also define the period of threshold calculation for the spike extraction step. It is 0-60 sec by default.
 
-![unnamed (2) (1)](https://user-images.githubusercontent.com/41677251/56573058-920d9280-65c0-11e9-9dff-8b86c14ff732.png)   
-_Figure 10._ Window to enter spike groups. Called by **Get spike channel info**
+![Screenshot from 2019-04-15 10:59:10](https://user-images.githubusercontent.com/41677251/56893364-bd8df280-6a82-11e9-9555-a12a9c2b99de.png)
+_Figure 9._ Window to enter spike groups. Called by **Get spike channel info**
 
 # Enter information about the location of files to process
 
 When you have done with describing channels identity, press ‘**I’m done**’ button. This will take you to the last step of preprocessing interface:
 
-_Figure 11._ Window to define files to process. Called by **GUI_StepThree_FolderInfo**
+![Screenshot from 2019-03-25 13:06:41](https://user-images.githubusercontent.com/41677251/56893449-f928bc80-6a82-11e9-8a1a-d5649cc759ed.png)
+_Figure 10._ Window to define files to process. Called by **GUI_StepThree_FolderInfo**
 
 In the upper left corner you will see the resume about your data. If everything is ok there, please click on the ‘**GetTheDataFolders**’ button and indicate how many folders you want to process/concatenate. Type 1 if you have only one session of data to pre-process and type the actual number if you have more. 
 
-_Figure 12._ Window to enter folders with files. Called by **GetTheDataFolders**
+![Screenshot from 2019-03-25 14:02:17](https://user-images.githubusercontent.com/41677251/56893489-22e1e380-6a83-11e9-9393-2ad5cd052fe2.png)
+_Figure 11._ Window to enter folders with files. Called by **GetTheDataFolders**
 
 In the new pop-up window you will see a table with ‘**GetFile**’ button in the left column. If you press this button, you will be asked to select a folder that contains files recorded with Intan (<amplifier.dat>, <digitalin.dat>, etc.) first, and then a folder that contains results of tracking (<behavResources.mat>). The folders should be provided always in such order! After you have selected the folders their full paths will appear in the second and third columns of the window.  
 The fourth column is reserved for the name of this specific session. Interval set with this name, that delineates the session in time, will be created in the _behavResources.mat_ if you concatenate several sessions together. The interval sets will be stored in the structure _SessionEpoch_.  
@@ -219,6 +231,7 @@ Then press on the drop-down menu that contains the list of folders for preproces
 
 After pressing ‘**I’m done**’ button the pre-processing will start.
 
+![Screenshot from 2019-03-25 14:23:10](https://user-images.githubusercontent.com/41677251/56893545-5290eb80-6a83-11e9-8483-0abb28a10e96.png)
 _Figure 13._ Final look of final window
 
 If you have only one recording session to pre-process, _behavResources.mat_ will be copied to the folder you do preprocessing in. If you concatenate several recorded sessions, the code will create the following variables in concatenated _behavResources_:

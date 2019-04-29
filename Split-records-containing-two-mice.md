@@ -1,5 +1,3 @@
-# Splitting a record
-
 Some records contain the data of two mice (Port A and Port B of Intan).
 This can be divided in two data file with:
 

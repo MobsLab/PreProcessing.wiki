@@ -16,4 +16,4 @@ Let's talk about each of them in details.
 
 # PathForExperiment is the basis for your manipulations
 
-**The rest should be finish on 06/05/2019**
+**The rest should be finished on 06/05/2019**

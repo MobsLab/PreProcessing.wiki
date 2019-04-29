@@ -4,6 +4,7 @@
 ### [behavResources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
 ### [Tracking](https://github.com/MobsLab/Processing/wiki/Tracking)
 ### [Preprocessing of Intan Files](https://github.com/MobsLab/Processing/wiki/Preprocessing-of-Intan-files)
+### [Splitting records with two mice](https://github.com/MobsLab/Processing/wiki/Split-records-containing-two-mice)
 ## Sleep processing
 ### [Sleep scoring](https://github.com/MobsLab/Processing/wiki/Sleep-scoring)
 ### [Sleep events](https://github.com/MobsLab/Processing/wiki/Sleep-events)

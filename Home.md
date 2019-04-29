@@ -12,13 +12,13 @@ It will describe how to compute sleep stages in several ways, and find the subst
 # Index
 ### [Home](https://github.com/MobsLab/Processing/wiki/Home)
 ## Preprocessing
-### [behavRessources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
+### [behavResources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
 ### [Tracking](https://github.com/MobsLab/Processing/wiki/Tracking)
 ### [Preprocessing of Intan Files](https://github.com/MobsLab/Processing/wiki/Preprocessing-of-Intan-files)
+### [Splitting records with two mice](https://github.com/MobsLab/Processing/wiki/Split-records-containing-two-mice)
 ## Sleep processing
 ### [Sleep scoring](https://github.com/MobsLab/Processing/wiki/Sleep-scoring)
 ### [Sleep events](https://github.com/MobsLab/Processing/wiki/Sleep-events)
 ### [Sleep substages](https://github.com/MobsLab/Processing/wiki/Sleep-substages)
-## Others
+## Other
 ### [Path_For_Experiment Codes](https://github.com/MobsLab/Processing/wiki/Path_For_Experiment-Codes)
-

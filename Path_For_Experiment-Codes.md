@@ -5,7 +5,7 @@ The lists are the functions that outputs you paths to all relevant folders. For 
 
     Dir = PathForExperiments_SoMuchScience('BaselineSleep');  
 
-To achieve relative comfort in manipulating the paths, several codes exist that treat the paths as sets of variables:
+To achieve relative comfort in manipulating the paths, several codes exist that treat the paths as sets of objects:
 * **PathForExperiments** - the main list for the project in question;
 * **RestrictPathForExperiment** leaves only the part of the output of **PathForExperiment** that satisfy to some condition;
 * **MergePathForExperiment** merges (_creates a union of_) two outputs of **PathForExperiment**;

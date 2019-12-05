@@ -48,6 +48,12 @@ When you are satisfied with the tracking (check that the fans since last change 
 
 ## Missing mask 
 
-If there is no mask in your behav_resources file, the software will ask you to make one. This works the same 
+If there is no mask in your behav_resources file, the software will ask you to make one. This works the same as for the online tracking. If you want to redo the mask, after choosing your video hit the 'Get Mask' button before you press play. 
 
+## Missing pixel to cm ratio 
+If there is no ratio of pixels to real measurements, the software will ask you to make one. This works the same as for the online tracking.
+
+## Launch batch
+
+Once you have added all the files you want to retract to the list. Press "Done" and then press "Launch Batch". 
 

@@ -14,13 +14,13 @@ Press the "Create Ref" button.
 Choose your video.
 Press the play button.
 Watch the video and press the "Get Frame" button twice when the mouse is in different parts of the environment. For example when it is at the top of the environment and then at the bottom or on the left then the right. We are going to use this to recreate a ref by taking parts of both images with no mouse. In the two images the whole of the mouse must be in completely separate parts of the environment (be careful of the tail)
-You will be prompted to give the position of the mouse in the top image. Use a single capital letter (T / B / L / R) to say whether the mouse is on the top, bottom, left or right. (Fig1A)
-Use the crosshairs to select the limit between the two images that will allow to make the ref. (Fig1B)
+You will be prompted to give the position of the mouse in the top image. Use a single capital letter (T / B / L / R) to say whether the mouse is on the top, bottom, left or right. (Fig1-top)
+Use the crosshairs to select the limit between the two images that will allow to make the ref. (Fig1-bottom)
 Check that the reference image on the bottom is mouse-free.
 The ref will be saved.
 Press Done.
 
-(https://user-images.githubusercontent.com/41677251/70258348-5a88da80-178c-11ea-87b6-542095a74915.png)
+![WikiTrackingOffline1](https://user-images.githubusercontent.com/41677251/70258348-5a88da80-178c-11ea-87b6-542095a74915.png)
 
 ## Launch the re-tracking
 

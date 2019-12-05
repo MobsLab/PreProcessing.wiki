@@ -43,6 +43,9 @@ Adjust the values of the slider. Examples of the use of some of these values are
 - smooth : the parameter is the size of the box around the mouse's current position that is used to calculate the number of pixels changing. It should be adjusted so that the dark grey box contains the whole mouse.
 - surround : this parameters smooths the original image taken from the camera. It should in general be set to 0, except when filming on a grid (for example in fear conditioning boxes).
 
+![WikiTrackingOffline2](https://user-images.githubusercontent.com/41677251/70258425-84da9800-178c-11ea-8f4f-d65614dfccd6.png)
+
+
 When you are satisfied with the tracking (check that the fans since last change is close to 0), press "Stop". You can choose between : 
 - No : don't retrack this mouse. If you want to go and check the NaN frames, press no and then press play again to choose Just the NaNs.
 - Track offline : will launch the offline tracking

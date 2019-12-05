@@ -31,7 +31,7 @@ Press play. You can choose between :
 - Just the NaNs : this will track only the frames which on previous tracking sessions failed to locate the mouse. You can use this functionality after having run the tracking on 'Everything'. This will allow you to specifically correct the values for the frames that didn't work.
 - Nothing : abort.
 
-Adjust the values of the slider. Examples of the use of some of these values are given on the [tracking page] (https://github.com/MobsLab/Processing/wiki/Tracking).
+Adjust the values of the slider. Examples of the use of some of these values are given on the [tracking page](https://github.com/MobsLab/Processing/wiki/Tracking).
 - video speed: increase / decrease the frame rate
 - time of vid: jump to a specific portion of the video. If the video speed is too high the button is faulty. Slow the speed down if you want to jump.
 - thr. : the black and white image is thresholded (mouse is dark on light background) according to this value. Everything dark enough is a potential location of the mouse.

@@ -5,6 +5,7 @@
 ### [Tracking](https://github.com/MobsLab/Processing/wiki/Tracking)
 ### [Preprocessing of Intan Files](https://github.com/MobsLab/Processing/wiki/Preprocessing-of-Intan-files)
 ### [Splitting records with two mice](https://github.com/MobsLab/Processing/wiki/Split-records-containing-two-mice)
+### [Offline tracking](https://github.com/MobsLab/Processing/wiki/Offline-tracking)
 ## Sleep processing
 ### [Sleep scoring](https://github.com/MobsLab/Processing/wiki/Sleep-scoring)
 ### [Sleep events](https://github.com/MobsLab/Processing/wiki/Sleep-events)

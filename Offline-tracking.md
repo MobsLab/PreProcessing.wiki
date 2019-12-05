@@ -20,6 +20,8 @@ Check that the reference image on the bottom is mouse-free.
 The ref will be saved.
 Press Done.
 
+(https://user-images.githubusercontent.com/41677251/70258348-5a88da80-178c-11ea-87b6-542095a74915.png)
+
 ## Launch the re-tracking
 
 Press the "Tracking" button.
@@ -56,4 +58,3 @@ If there is no ratio of pixels to real measurements, the software will ask you t
 ## Launch batch
 
 Once you have added all the files you want to retract to the list. Press "Done" and then press "Launch Batch". 
-

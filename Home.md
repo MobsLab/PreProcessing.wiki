@@ -20,6 +20,6 @@ It will describe how to compute sleep stages in several ways, and find the subst
 ## Sleep processing
 ### [Sleep scoring](https://github.com/MobsLab/Processing/wiki/Sleep-scoring)
 ### [Sleep events](https://github.com/MobsLab/Processing/wiki/Sleep-events)
-[Sleep substages](https://github.com/MobsLab/Processing/wiki/Sleep-substages)
+### [Sleep substages](https://github.com/MobsLab/Processing/wiki/Sleep-substages)
 ## Other
 ### [Path_For_Experiment Codes](https://github.com/MobsLab/Processing/wiki/Path_For_Experiment-Codes)

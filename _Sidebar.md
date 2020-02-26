@@ -13,4 +13,4 @@
 ## Other
 ### [Path_For_Experiment Codes](https://github.com/MobsLab/Processing/wiki/Path_For_Experiment-Codes)
 ### [DeepLabCut tracking](https://github.com/MobsLab/Processing/wiki/DeepLabCut)
-### 
+### [Tail temperature tracking](https://github.com/MobsLab/Processing/wiki/Tail-temperature-tracking)

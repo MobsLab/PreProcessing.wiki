@@ -3,6 +3,7 @@
 ## Preprocessing
 ### [behavResources.mat](https://github.com/MobsLab/Processing/wiki/behavResources.mat)
 ### [Tracking](https://github.com/MobsLab/Processing/wiki/Tracking)
+### [DeepLabCut tracking](https://github.com/MobsLab/Processing/wiki/DeepLabCut)
 ### [Preprocessing of Intan Files](https://github.com/MobsLab/Processing/wiki/Preprocessing-of-Intan-files)
 ### [Splitting records with two mice](https://github.com/MobsLab/Processing/wiki/Split-records-containing-two-mice)
 ### [Offline tracking](https://github.com/MobsLab/Processing/wiki/Offline-tracking)

@@ -37,7 +37,7 @@ The Y coordinates of the RightEar are in DLC(:,5) because DLC(:,4) contains the 
 In order to extract a reliable value of tail temperature that wouldn’t dramatically depend on a perfectly accurate pixel tracking, we use a geometrical trick to do that.
 We take the segment between the tail base and tail center, and we determine the coordinates of the straight line perpendicular to this segment that passes from its center.
 
-![Temperature along the bisector ](https://www.dropbox.com/preview/Mobs_member/OthmanLahrach/Students%20meeting%20presentation/TailTempTrack.png?role=personal)
+![Temperature along the bisector ](https://www.dropbox.com/s/qjfisw12zumpemb/TailTempTrack.png?dl=0)
 
 We extract the temperature profile along this line and try to determine when the line intersects the tail. It usually shows as a peak in temperature with a higher derivative than when this line crosses the body (the tail is hot and thin)
 The « Radius » variable determines how long this line should be. Keep in mind that if it’s too long, we risk to cross the body or outside maze more often.

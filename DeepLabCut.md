@@ -1,5 +1,5 @@
-**Installing DeepLabCut on your computer :**
-
+### **Installing DeepLabCut on your computer :**
+***
 **CPU only :**
 
 Install Anaconda from the web.
@@ -9,40 +9,65 @@ Launch the command prompt.
 Use anaconda to create a new environment :
   `conda create --name dlc-CPU python=3.6` (you can use any name you want instead of dlc-cpu)
 
-NB: You may have some issues with the command conda. One solution that worked for me is to use the following command line every time you open a new command prompt : [ source ~/anaconda*/bin/activate root ]
+> **NB: You may have some issues with the command conda. One solution that worked for me is to use the following command line every time you open a new command prompt : `source ~/anaconda*/bin/activate root`**
 
-Activate the environment (you have to do this every time you plan on using it) [ conda activate dlc-CPU ]
-[ conda install tensorflow ] (if you run into problems later, try tensorflow==1.15)
-[ pip install deeplabcut ]
-[ conda install ipython ]
-[ conda install wxpython ]
-launch ipython : [ ipython ]
-Once ipython is launched, you should see ‘>>>’
-Try importing tensorflow to check its installation : [ import tensorflow ] 
-Try importing DeepLabCut : [ import deeplabcut ]
-[ deeplabcut.launch_dlc() ]
+Activate the environment (you have to do this every time you plan on using it):
+`conda activate dlc-CPU`
+
+`conda install tensorflow`  (if you run into problems later, try tensorflow==1.15)
+
+`pip install deeplabcut`
+
+`conda install ipython`
+
+`conda install wxpython`
+
+launch ipython : `ipython`
+
+Once ipython is launched, you should see **`In [1]`**
+
+Try importing tensorflow to check its installation :  `import tensorflow`
+
+Try importing DeepLabCut : `import deeplabcut`
+
+Then `deeplabcut.launch_dlc()`
 
 
 
+***
+**With an Nvidia GPU (way faster) :**
 
-With an Nvidia GPU (way faster) :
 Start by installing CUDA on your computer from the Nvidia website.
-Install Anaconda
-Launch the command prompt
-conda create --name dlc-gpu python=3.6
-conda activate dlc-gpu
-conda install tensorflow-gpu
-pip install deeplabcut
-conda install ipython
-ipython
-import tensorflow
-import deeplabcut
-deeplabcut.launch_dlc()
 
+Install Anaconda
+
+Launch the command prompt
+
+`conda create --name dlc-gpu python=3.6`
+
+`conda activate dlc-gpu`
+
+`conda install tensorflow-gpu`
+
+`pip install deeplabcut`
+
+`conda install ipython`
+
+`ipython`
+
+`import tensorflow`
+
+`import deeplabcut`
+
+`deeplabcut.launch_dlc()`
+
+****
+
+### **Using DeepLabCut on your computer**
 Now that DeepLabCut is installed and works properly, you are able to open the GUI.
 From there you can either :
 
-Start a new project:
+**Start a new project:**
 conda activate dlc-GPU
 ipython
 import deeplabcut

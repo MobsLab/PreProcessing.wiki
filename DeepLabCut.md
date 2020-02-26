@@ -178,3 +178,6 @@ Go to the folder where you have selected the videos that you have analysed. You 
 
 Once you finished tracking your points of interest in your video, you can export the CSV file to Matlab for further analysis :
 Start by opening the resulting CSV file to understand the content of each column. Generally, each line corresponds to a different frame of the video. The first column corresponds to the frame number, the second column is the x coordinates of the first tracked body part, the third column is the y coordinates of the first tracked body part, the fourth column is the likelihood score that DeepLabCut gave for its tracking of the first body part. The fifth column is the x coordinates of the second tracked body part. And so on …
+
+
+_Wiki by Othman. Please contact me by email if you find any issue after following this tutorial._

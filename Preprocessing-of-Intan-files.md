@@ -4,9 +4,8 @@ Preprocessing of electrophysiology data refers to two main operations that are p
 * Converting data from the formats of the recording software (Intan software in our case) to the convenient format (Matlab or Python);
 * Perform basic conventional transformations of the signal. These transformations are well-established in the community, so you do them now, and do not bother in the future.
 
-### If you record files in *Intan*, see below:
-
 Before you start the preprocessing, check that you have two folders:
+### If you recorded files in *Intan*:
 1. One comes from the Intan software and contains electrophysiology data with the files names such as
 * **amplifier.dat**- this is the file with brain signals - the heaviest and the most important of all; (if the merging and ref substraction is already done, the name of this file has to be amplifier_MXXX.dat (XXX=mouse number))
 *  **auxiliary.dat** - this file contain 3-axis accelerometer data. Accelerometer is present only on 32 channel headstages, so you will not have this file if you record with 16 channel headstage;
@@ -14,6 +13,12 @@ Before you start the preprocessing, check that you have two folders:
 *  **supply.dat** - this file contains information about power supply to the recording board. Always exists.
 * **time.dat** - this file contains timestamps of the recording. Always exists.
 The name of this folder has to end by the date and time of the session : ‘_yymmdd_hhmmss’
+### If you recorded in *OpenEphys*:
+Within your experimentN/recordingN you have two folders: *continuous* and *events*.
+* In *continuous* you have to make sure that you have file named **continuous.dat**. It contains all your brain recordings **and** accelerometers channels.
+* In *events* you have events from all modules of OpenEphys in Python .npy format. To convert them into .mat, open shell and type
+```~/Dropbox/Kteam/PrgMatlab/OnlinePlaceDecoding/matlab/convertEvents2Mat -p /path/to/your/recording/experimentN/recordingN/events/```
+
 2. Another folder comes from the Matlab and the tracking code that you used to control your experiment. It contains video recorded from the camera and **behavResources.mat** with the results of tracking.
 
 If you have both folders and all necessary files, you can start preprocessing. All codes are stored in _Dropbox/PrgMatlab/Processing/_. With these codes you can either preprocess one session of data or concatenate several separate recording sessions.  
@@ -74,7 +79,7 @@ _Figure 2._ Window to enter general information about the identity of the channe
 * **NumWidebandChannels** - enter how many channels you have recorded. Usually, you record 16 or 32 channels, but the number could be any (if you supressed recording of some channels, f.e.);
 * Tick **Are there spikes to process** if you have spikes to process. This box checked will allow you to describe spike groups later, which will not happen if this box is not checked;
 * **NumAcceleroChannels** - choose how many accelerometer channels you have. 0 if you recorded with 16-channel headstage, or chose not to record accelerometer on other headstages. 3 if you recorded with 32-channel headstage, 6 if you recorded with 2 32-channel headstages, etc.
-* **NumDigChannels** - enter number of digital channels - it is 0 (if you did not record them) or 1 (if you did). Real number of channels is encoded in **NumDigitalInputs** - enter there how many inputs you have opened in the Intan Software to record. If you press on ‘**? Digin ?**’ yellow button, you will see help. To close it, press on the button again.
+* **NumDigChannels** - enter number of digital channels - it is 0 (if you did not record them **or if you recorded a signal with OpenEphys**) or 1 (if you did). Real number of channels is encoded in **NumDigitalInputs** - enter there how many inputs you have opened in the Intan Software to record. If you press on ‘**? Digin ?**’ yellow button, you will see help. To close it, press on the button again.
 * **NumAnalogChannels** - enter number of analog channels you recorded.
 
 Press ‘**I’m done**’ button - this will record your answers to _ExpeInfo.mat_.
@@ -220,7 +225,8 @@ When you have done with describing channels identity, press ‘**I’m done**’
 ![Screenshot from 2019-03-25 13:06:41](https://user-images.githubusercontent.com/41677251/56893449-f928bc80-6a82-11e9-8a1a-d5649cc759ed.png)
 _Figure 10._ Window to define files to process. Called by **GUI_StepThree_FolderInfo**
 
-In the upper left corner you will see the resume about your data. If everything is ok there, please click on the ‘**GetTheDataFolders**’ button and indicate how many folders you want to process/concatenate. Type 1 if you have only one session of data to pre-process and type the actual number if you have more. 
+In the upper left corner you will see the resume about your data. If everything is ok there, please click on the ‘**GetTheDataFolders**’ button. Answer the questions and indicate how many folders you want to process/concatenate. Type 1 if you have only one session of data to pre-process and type the actual number if you have more.
+**!!! Note that at the moment you can pre-process either the files that were recorded entirely in Intan or entirely in OpenEphys**
 
 ![Screenshot from 2019-03-25 14:02:17](https://user-images.githubusercontent.com/41677251/56893489-22e1e380-6a83-11e9-9393-2ad5cd052fe2.png)
 _Figure 11._ Window to enter folders with files. Called by **GetTheDataFolders**

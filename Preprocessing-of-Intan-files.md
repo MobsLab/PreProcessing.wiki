@@ -4,6 +4,8 @@ Preprocessing of electrophysiology data refers to two main operations that are p
 * Converting data from the formats of the recording software (Intan software in our case) to the convenient format (Matlab or Python);
 * Perform basic conventional transformations of the signal. These transformations are well-established in the community, so you do them now, and do not bother in the future.
 
+If you record files in *Intan*, see below:
+
 Before you start the preprocessing, check that you have two folders:
 1. One comes from the Intan software and contains electrophysiology data with the files names such as
 * **amplifier.dat**- this is the file with brain signals - the heaviest and the most important of all; (if the merging and ref substraction is already done, the name of this file has to be amplifier_MXXX.dat (XXX=mouse number))

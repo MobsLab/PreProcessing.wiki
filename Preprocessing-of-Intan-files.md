@@ -216,6 +216,7 @@ Upon pressing, you will be asked to give the number of spike groups which would 
 Re-referencing procedure will create a branch of files to which suffix ‘__SpikeRef_’ would be added. You can also define the period of threshold calculation for the spike extraction step. It is 0-60 sec by default.
 
 ![Screenshot from 2019-04-15 10:59:10](https://user-images.githubusercontent.com/41677251/56893364-bd8df280-6a82-11e9-9555-a12a9c2b99de.png)
+
 _Figure 9._ Window to enter spike groups. Called by **Get spike channel info**
 
 # Enter information about the location of files to process
@@ -223,9 +224,16 @@ _Figure 9._ Window to enter spike groups. Called by **Get spike channel info**
 When you have done with describing channels identity, press ‘**I’m done**’ button. This will take you to the last step of preprocessing interface:
 
 ![Screenshot from 2019-03-25 13:06:41](https://user-images.githubusercontent.com/41677251/56893449-f928bc80-6a82-11e9-8a1a-d5649cc759ed.png)
+
 _Figure 10._ Window to define files to process. Called by **GUI_StepThree_FolderInfo**
 
-In the upper left corner you will see the resume about your data. If everything is ok there, please click on the ‘**GetTheDataFolders**’ button. Answer the questions and indicate how many folders you want to process/concatenate. Type 1 if you have only one session of data to pre-process and type the actual number if you have more.
+In the upper left corner you will see the resume about your data. If everything is ok there, please click on the ‘**GetTheDataFolders**’ button. You will have to answer several questions about the data:
+ * Is there ephys?  - Do you have .dat files? <Yes or No>
+ * Which software did you use? <If you used Intan only for all your recordings to be pre-processed please press *Intan*, if you used OpenEphys at least in the single recording please press *OpenEphys or mixed*
+ * Is there behavior? - Do you have behavResources.mat with tracking? <Yes or No>
+ * Do you want to clean spike files (from stimulations and high-amplitude noise)? If you press *Yes* here, .spk files with waveforms and .res files with spike times will be cleaned from all spikes that fall within StimEpoch in behavResources.mat and from all periods when signal exceeds 290 mkV (1500 in a.u.). Upon pressing *Yes*, you will have to enter the duration of stimulation in seconds.
+ * Number of folders to concatenate- Type 1 if you have only one session of data to pre-process and type the actual number if you have more.
+
 **!!! Note that at the moment you can pre-process either the files that were recorded entirely in Intan or entirely in OpenEphys**
 
 ![Screenshot from 2019-03-25 14:02:17](https://user-images.githubusercontent.com/41677251/56893489-22e1e380-6a83-11e9-9393-2ad5cd052fe2.png)

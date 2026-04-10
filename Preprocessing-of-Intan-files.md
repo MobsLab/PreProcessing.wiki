@@ -79,7 +79,7 @@ _Figure 2._ Window to enter general information about the identity of the channe
 * **NumWidebandChannels** - enter how many channels you have recorded. Usually, you record 16 or 32 channels, but the number could be any (if you supressed recording of some channels, f.e.);
 * Tick **Are there spikes to process** if you have spikes to process. This box checked will allow you to describe spike groups later, which will not happen if this box is not checked;
 * **NumAcceleroChannels** - choose how many accelerometer channels you have. 0 if you recorded with 16-channel headstage, or chose not to record accelerometer on other headstages. 3 if you recorded with 32-channel headstage, 6 if you recorded with 2 32-channel headstages, etc.
-* **NumDigChannels** - enter number of digital channels - it is 0 (if you did not record them **or if you recorded a signal with OpenEphys**) or 1 (if you did). Real number of channels is encoded in **NumDigitalInputs** - enter there how many inputs you have opened in the Intan Software to record. If you press on ‘**? Digin ?**’ yellow button, you will see help. To close it, press on the button again.
+* **NumDigChannels** - enter number of digital channels - it is 0 (if you did not record them **or if you recorded a signal with OpenEphys**) or 1 (if you did). Real number of channels is encoded in **NumDigitalInputs** - enter there how many inputs you have opened in the Intan Software to record or how many digital inputs were actually used in open ephys. If you press on ‘**? Digin ?**’ yellow button, you will see help. To close it, press on the button again.
 * **NumAnalogChannels** - enter number of analog channels you recorded.
 
 Press ‘**I’m done**’ button - this will record your answers to _ExpeInfo.mat_.
@@ -131,6 +131,8 @@ You can also press ‘Apply Same Info to Multiple Channels’ and define several
 
 
 After you have defined the identities of each electrophysiological channel, you will be asked to provide the identities digital inputs you have recorded. After pressing ‘**Digital Channel Identity**’ button, the window will open with drop-down menus (their number will be equal to the number you have indicated in **NumDigitalInputs** field). 
+** if you are using OpenEphys, still give the identity of the digital inputs **
+
 
 ![pasted image 0 (3) (1)](https://user-images.githubusercontent.com/41677251/56571462-4ad1d280-65bd-11e9-8fb0-22aacf3c6e51.png)   
 _Figure 4._ Window to enter identities of digital channels. Called by **Digital Channel Identity**.

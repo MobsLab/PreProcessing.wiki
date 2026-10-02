@@ -11,6 +11,11 @@
 ### [Sleep events](https://github.com/MobsLab/Processing/wiki/Sleep-events)
 ### [Sleep substages](https://github.com/MobsLab/Processing/wiki/Sleep-substages)
 ## Experimental protocols
+
+## Installation
+### [Install github](https://github.com/MobsLab/PreProcessing/wiki/Installation-basics-:-github)
+
+
 ## Other
 ### [Path_For_Experiment Codes](https://github.com/MobsLab/Processing/wiki/Path_For_Experiment-Codes)
 ### [DeepLabCut tracking](https://github.com/MobsLab/Processing/wiki/DeepLabCut)

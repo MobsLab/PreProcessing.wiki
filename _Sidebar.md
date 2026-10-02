@@ -14,7 +14,7 @@
 
 ## Installation
 ### [Install github](https://github.com/MobsLab/PreProcessing/wiki/Installation-basics-:-github)
-
+### [Install rustdesk](https://github.com/MobsLab/PreProcessing/wiki/Install-rustdesk)
 
 ## Other
 ### [Path_For_Experiment Codes](https://github.com/MobsLab/Processing/wiki/Path_For_Experiment-Codes)
